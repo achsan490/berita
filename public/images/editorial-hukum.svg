@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1C1917"/>
+      <stop offset="55%" stop-color="#292524"/>
+      <stop offset="100%" stop-color="#44403C"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.62" cy="0.38" r="0.55">
+      <stop offset="0%" stop-color="#D97706" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#1C1917" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <rect width="1200" height="675" fill="url(#glow)"/>
+  <!-- Classical courtroom columns -->
+  <g fill="#57534E" opacity="0.22">
+    <rect x="120" y="0" width="58" height="675"/>
+    <rect x="260" y="0" width="58" height="675"/>
+    <rect x="882" y="0" width="58" height="675"/>
+    <rect x="1022" y="0" width="58" height="675"/>
+  </g>
+  <!-- Editorial balance scale motif -->
+  <g stroke="#FBBF24" stroke-width="6" stroke-linecap="round" opacity="0.92">
+    <line x1="600" y1="150" x2="600" y2="510"/>
+    <line x1="470" y1="510" x2="730" y2="510"/>
+    <line x1="360" y1="220" x2="840" y2="195"/>
+  </g>
+  <circle cx="600" cy="145" r="14" fill="#F59E0B"/>
+  <!-- Left pan -->
+  <path d="M360 220 L295 360 M360 220 L425 360" stroke="#FCD34D" stroke-width="3" opacity="0.78"/>
+  <path d="M275 360 Q360 415 445 360 Z" fill="#D97706" opacity="0.88"/>
+  <!-- Right pan -->
+  <path d="M840 195 L775 335 M840 195 L905 335" stroke="#FCD34D" stroke-width="3" opacity="0.78"/>
+  <path d="M755 335 Q840 390 925 335 Z" fill="#D97706" opacity="0.88"/>
+  <!-- Base plinth -->
+  <rect x="430" y="510" width="340" height="24" rx="3" fill="#0C0A09"/>
+  <rect x="370" y="534" width="460" height="141" fill="#0C0A09" opacity="0.65"/>
+  <rect x="64" y="56" width="52" height="5" fill="#F59E0B"/>
+</svg>
+

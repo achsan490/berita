@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="55%" stop-color="#1E3A8A"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="0.5" cy="0.5" r="0.45">
+      <stop offset="0%" stop-color="#60A5FA" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <rect width="1200" height="675" fill="url(#halo)"/>
+  <!-- Stylized globe lines -->
+  <g stroke="#93C5FD" stroke-opacity="0.35" stroke-width="2" fill="none">
+    <circle cx="600" cy="340" r="245"/>
+    <ellipse cx="600" cy="340" rx="115" ry="245"/>
+    <ellipse cx="600" cy="340" rx="195" ry="245"/>
+    <line x1="355" y1="340" x2="845" y2="340"/>
+    <ellipse cx="600" cy="245" rx="224" ry="44"/>
+    <ellipse cx="600" cy="435" rx="224" ry="44"/>
+  </g>
+  <!-- Diplomatic arcs -->
+  <path d="M295 415 Q495 160 725 275" stroke="#F8FAFC" stroke-width="3" stroke-dasharray="10 8" opacity="0.78"/>
+  <path d="M465 390 Q660 220 915 350" stroke="#FBBF24" stroke-width="3" opacity="0.88"/>
+  <circle cx="295" cy="415" r="8" fill="#60A5FA"/>
+  <circle cx="465" cy="390" r="10" fill="#DC2626" stroke="#FFFFFF" stroke-width="3"/>
+  <circle cx="725" cy="275" r="8" fill="#F8FAFC"/>
+  <circle cx="915" cy="350" r="8" fill="#FBBF24"/>
+  <rect x="64" y="56" width="52" height="5" fill="#3B82F6"/>
+</svg>
+

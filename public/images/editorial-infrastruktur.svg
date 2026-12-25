@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#312E81"/>
+      <stop offset="50%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#9A3412"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <!-- Horizon & hills -->
+  <path d="M0 440 Q280 315 560 400 Q880 300 1200 390 L1200 675 L0 675 Z" fill="#0F172A" opacity="0.55"/>
+  <!-- Viaduct bridge -->
+  <rect x="0" y="425" width="1200" height="22" fill="#E2E8F0" opacity="0.85"/>
+  <g fill="#334155">
+    <rect x="140" y="447" width="38" height="228"/>
+    <rect x="380" y="447" width="38" height="228"/>
+    <rect x="620" y="447" width="38" height="228"/>
+    <rect x="860" y="447" width="38" height="228"/>
+    <rect x="1080" y="447" width="38" height="228"/>
+  </g>
+  <!-- Sleek modern train silhouette -->
+  <path d="M180 422 L910 422 Q980 422 1030 398 L955 370 L180 370 Z" fill="#F8FAFC"/>
+  <path d="M180 402 L995 402 L1018 410 L180 410 Z" fill="#DC2626"/>
+  <g fill="#0F172A" opacity="0.82">
+    <rect x="230" y="382" width="46" height="12" rx="2"/>
+    <rect x="300" y="382" width="46" height="12" rx="2"/>
+    <rect x="370" y="382" width="46" height="12" rx="2"/>
+    <rect x="440" y="382" width="46" height="12" rx="2"/>
+    <rect x="510" y="382" width="46" height="12" rx="2"/>
+    <rect x="580" y="382" width="46" height="12" rx="2"/>
+    <rect x="650" y="382" width="46" height="12" rx="2"/>
+    <rect x="720" y="382" width="46" height="12" rx="2"/>
+    <rect x="790" y="382" width="46" height="12" rx="2"/>
+    <rect x="860" y="382" width="60" height="12" rx="3"/>
+  </g>
+  <rect x="64" y="56" width="52" height="5" fill="#F97316"/>
+</svg>
+
